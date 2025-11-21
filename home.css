@@ -1,0 +1,121 @@
+body {
+    margin: 0%;
+    padding: 0%;
+    background-color: #2d6b7e;
+}
+
+header {
+    margin: 0%;
+    padding: 20px;
+    background-color: #2b4f72;
+    box-shadow: 0 30px 30px rgb(0, 0, 0);
+}
+
+h1 {
+    font-size: 45px;
+}
+
+h3 {
+    color: aliceblue;
+    font-size: 30px;
+}
+
+
+a {
+    margin: 20px;
+    padding: 0px;
+    text-decoration: none;
+    text-align: center;
+    color: white;
+
+}
+
+a:hover {
+    color: #7ba0f0;
+
+}
+
+.heading p {
+    display: flex;
+    color: black;
+    font-size: 20px;
+    color: aliceblue;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+
+nav {
+    margin: 15px;
+    padding: 20px;
+    text-align: center;
+    font-size: 30px;
+    
+}
+
+#content-section {
+    margin: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.logo img {
+    margin: 40px;
+    padding: 40px;
+    width: 300px;
+    height: 300px;
+    border-radius: 100px;
+    display: flex;
+}
+
+.btn-one {
+    font-size: 30px;
+    background-color: black;
+    color: beige;
+    border-radius: 8px;
+    cursor: pointer;
+    border: none;
+}
+
+.btn-two {
+    font-size: 30px;
+    background-color: black;
+    color: beige;
+    display: inline;
+    margin: 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    border: none;
+
+}
+
+.btn-one:hover {
+    background-color: rgb(100, 123, 139);;
+}
+
+.btn-two:hover {
+    background-color: rgb(100, 123, 139);;
+}
+
+.heading h1 span {
+    color: rgb(8, 39, 59);
+    font-size: 35px;
+    display: inline;
+   
+
+}
+
+.heading h1 {
+    color: aliceblue;
+}
+
+footer {
+    margin: 0px;
+    padding: 1px;
+    background-color:  #2b4f72;
+    color: aliceblue;
+    font-size: 30px;
+    text-align: center;
+}
+
